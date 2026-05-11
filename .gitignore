@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Don't want to add another dependecy, so we're using a json file instead of .env files
+secrets.json
+
+# Don't want to push all of the levels to github
+Levels/*
+!Levels/.keep
+
+# Virtual environments
+.venv
